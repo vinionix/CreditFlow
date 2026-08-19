@@ -1,75 +1,81 @@
 # CreditFlow
 
-Projeto de API para estudos de backend com foco em fluxo de crédito e organização de uma aplicação em camadas.
+Projeto de backend idealizado para estudar um fluxo relacionado a análise/gestão de crédito.
 
-A proposta do repositório é servir como base para praticar modelagem de domínio, criação de endpoints, regras de negócio e persistência de dados em um contexto próximo de análise/gestão de crédito.
+## Estado atual
+
+O repositório ainda **não contém evidência suficiente de implementação** para apresentar com segurança uma stack completa, endpoints, banco de dados ou arquitetura em camadas como funcionalidades já prontas.
+
+Por isso, este README separa claramente a ideia do projeto do que ainda precisa ser implementado.
 
 ## Objetivo
 
-Construir uma aplicação backend que represente um fluxo de crédito, permitindo evoluir conceitos como cadastro, análise, validação de dados e separação entre camadas da aplicação.
+Transformar um domínio de crédito em uma aplicação backend com regras explícitas e testáveis.
 
-## Tecnologias e conceitos previstos
+Possíveis conceitos de domínio incluem:
 
-As tecnologias exatas devem ser confirmadas conforme o projeto evoluir no repositório. Pelo contexto do projeto, a documentação assume apenas o objetivo geral e evita afirmar dependências que não estejam claras nos arquivos atuais.
+- cliente/solicitante;
+- solicitação de crédito;
+- valor solicitado;
+- status da análise;
+- validações;
+- decisão;
+- motivo da decisão;
+- timestamps/auditoria.
 
-Conceitos centrais do projeto:
+A modelagem final deve nascer do código e dos testes, não apenas da documentação.
 
-- backend e APIs;
-- organização em camadas;
-- regras de negócio;
-- validação de dados;
-- persistência de informações;
-- documentação de endpoints;
-- domínio relacionado a crédito.
-
-## Funcionamento geral
-
-A estrutura atual do repositório ainda não deixa claro, de forma segura, quais endpoints, entidades, banco de dados ou comandos de execução estão implementados.
-
-Por isso, esta documentação descreve o propósito do projeto e mantém as instruções técnicas abertas até que os arquivos de aplicação, dependências e scripts estejam presentes ou melhor organizados.
-
-## Como executar
-
-Ainda não há informação suficiente no repositório para documentar um processo confiável de execução.
-
-Quando a estrutura da aplicação estiver consolidada, esta seção deve incluir:
+## Roadmap técnico sugerido
 
 ```text
-1. pré-requisitos
-2. variáveis de ambiente
-3. comando para subir banco de dados, se houver
-4. comando para executar a aplicação
-5. exemplos de requisição
+modelagem de domínio
+       ↓
+contratos da API
+       ↓
+validação
+       ↓
+regras de negócio
+       ↓
+persistência
+       ↓
+migrations
+       ↓
+testes de integração
+       ↓
+Docker / ambiente local
 ```
 
-## Status atual
+## Critério para virar projeto de portfólio
 
-Projeto em fase inicial de estruturação/documentação.
+Antes de promover o CreditFlow como um backend relevante, o repositório deveria conter:
 
-O README anterior continha apenas o título do projeto. Não foram identificadas informações suficientes para afirmar stack, endpoints, banco de dados ou fluxo completo de execução sem risco de inventar detalhes.
+- código executável;
+- stack explicitamente confirmada;
+- entidades/modelos;
+- endpoints documentados;
+- validações;
+- banco e migrations;
+- exemplos de request/response;
+- tratamento de erros;
+- testes automatizados;
+- instruções reproduzíveis de execução.
 
-## Evolução do projeto
+## Status
 
-- Definição da ideia central: API relacionada a fluxo de crédito.
-- Criação do repositório.
-- Fase atual: documentação inicial e preparação para organização da base do projeto.
+Projeto em fase inicial/placeholder.
 
-## Próximos passos sugeridos
+Esse status é intencionalmente explícito para evitar que uma descrição forte prometa mais do que o código atualmente prova.
 
-- Adicionar a estrutura real da aplicação ao repositório.
-- Definir stack principal no README após confirmação nos arquivos do projeto.
-- Documentar entidades, endpoints e regras de negócio implementadas.
-- Incluir instruções de execução local.
-- Adicionar exemplos de requisições.
+## Posição no portfólio
 
-## Aprendizados esperados
+**Recomendação atual: privado ou arquivado até existir implementação real.**
 
-- Estruturação de uma API backend.
-- Separação de responsabilidades entre camadas.
-- Modelagem de regras de negócio.
-- Validação de entrada e tratamento de erros.
-- Documentação técnica honesta e rastreável ao código.
+Quando a aplicação estiver funcional, ela pode voltar a ser pública e se tornar um bom projeto de backend/fintech. Antes disso, um repositório quase vazio tende a reduzir a confiança do recrutador no restante do portfólio.
+
+## Documentação
+
+- [Technical Overview](docs/TECHNICAL_OVERVIEW.md) — separação entre direção do projeto e evidência implementada, roadmap e quality bar para publicação.
 
 ## Autor
 
-Desenvolvido por [vinionix](https://github.com/vinionix).
+Projeto de estudos de [Vinícius Fidelis](https://github.com/vinionix).
